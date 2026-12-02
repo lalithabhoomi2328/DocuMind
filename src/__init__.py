@@ -1,0 +1,3 @@
+"""
+DocuMind source package.
+"""
